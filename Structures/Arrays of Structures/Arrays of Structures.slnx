@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Arrays of Structures.vcxproj" />
+  <Project Path="Arrays of Structures.vcxproj" Id="4cb50ff3-0360-4265-9b0d-da0f7a9bb994" />
 </Solution>
