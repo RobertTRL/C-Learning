@@ -7,10 +7,22 @@
 
 int getword(char*, int);
 int binsearch(char, struct key*, int);
+
 struct key {
 	char *word;
 	int count;
-} keytab[NKEYS];
+	} keytab[] = {
+		"auto", 0,
+		"break", 0,
+		"case", 0,
+		"char", 0,
+		"const", 0,
+		"continue", 0,
+		"default", 0,
+		"unsigned", 0,
+		"void", 0,
+		"volatile", 0
+};
 
 /* count C keywords */
 int main() {
@@ -46,15 +58,15 @@ int binsearch(char word, struct key tab[], int n) {
 	return -1;
 }
 
-int getword(char *word, int lim) {
-	
+int getword(char* word, int lim) {
+
 	int c, getch(void);
 	void ungetch(int);
-	char *w = word;
+	char* w = word;
 	while (isspace(c = getch()))
 		;
 	if (c != EOF)
-			*w++ = c;
+		*w++ = c;
 	if (!isalpha(c)) {
 		*w = '\0';
 		return c;
@@ -67,3 +79,4 @@ int getword(char *word, int lim) {
 		}
 	*w = '\0';
 	return word[0];
+}
