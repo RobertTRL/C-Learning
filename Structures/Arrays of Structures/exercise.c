@@ -4,20 +4,27 @@
 
 int getword(char* word, int lim) {
 
-	int c, getch(void);
+	int c, nextc, getch(void);
 	void ungetch(int);
 	char* w = word;
+
 	while (isspace(c = getch()))
 		;
+	
 	if (c != EOF)
 		*w++ = c;
-	if (!isalpha(c)) {
-		*w = '\0';
-		return c;
-	}
+	
+	//if (c == '/' && ((nextc = getch()) == '*')) {
+
+	//}
+
+	//if (!isalpha(c) || c != '"' || c != '#') {
+	//	*w = '\0';
+	//	return c;
+	//}
 
 	for (; --lim > 0; w++)
-		if (!isalnum(*w = getch())) {
+		if (!isalnum(*w = getch()) || *w != '_') {
 			ungetch(*w);
 			break;
 		}
