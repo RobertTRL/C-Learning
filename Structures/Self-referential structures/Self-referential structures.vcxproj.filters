@@ -18,5 +18,8 @@
     <ClCompile Include="example1.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="exercise1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
