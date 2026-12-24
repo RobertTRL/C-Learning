@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Self-referential structures.vcxproj" />
+  <Project Path="Self-referential structures.vcxproj" Id="6efe37a7-4609-47f9-a7ef-cba26f2e1d02" />
 </Solution>
